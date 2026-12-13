@@ -1,0 +1,12 @@
+# Dataset downloaded by the notebook (Exercise 4), about 63 MB
+MNIST/
+
+# File written by the notebook itself (Exercise 3)
+data_file.csv
+
+# Jupyter and Python caches
+.ipynb_checkpoints/
+__pycache__/
+
+# macOS folder metadata
+.DS_Store
